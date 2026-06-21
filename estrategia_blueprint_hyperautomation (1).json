@@ -1,0 +1,36 @@
+{
+  "dictamen_estrategia_hyperautomation": "Análisis pericial del ecosistema híbrido propuesto: se utilizará OCR para extraer información de los correos electrónicos, luego se aplicará Machine Learning para clasificar los correos en categorías de soporte, notificación de OTRS o cambios de Redmine Transversal. La IA Generativa se utilizará para resumir el contenido de los correos y determinar su importancia. Finalmente, RPA se encargará de crear tareas en Redmine para los nuevos soportes o operaciones. Se integrarán APIs para conectar con Outlook, OTRS y Redmine.",
+  "matriz_distribucion_trabajo_porcentaje": {
+    "automatizacion_autonoma_pura": 70.0,
+    "supervision_humana_hitl": 20.0,
+    "flujos_mixtos_orquestados": 10.0
+  },
+  "desglose_de_tareas_y_gobernanza": {
+    "tareas_a_automatizar": [
+      "Extracción de información de correos electrónicos con OCR",
+      "Clasificación de correos con Machine Learning",
+      "Creación de tareas en Redmine con RPA"
+    ],
+    "tareas_bajo_supervision_humana": [
+      "Revisión de la clasificación y resumen de correos",
+      "Aprobación de la creación de tareas en Redmine"
+    ]
+  },
+  "stack_herramientas_concretas": [
+    "UiPath + Camunda para RPA y orquestación",
+    "LangGraph + Azure AI Document Intelligence para OCR y Machine Learning",
+    "Python ML + n8n para integración con APIs"
+  ],
+  "arquitectura_objetivo_y_kpis": {
+    "blueprint_arquitectura": "Estructura lógica de los flujos de información: ingesta de correos electrónicos, clasificación y resumen, creación de tareas en Redmine. Capas lógicas: presentación, aplicación, datos y integración.",
+    "indicadores_kpi_claves": [
+      "KPI 1: Reducción del tiempo de respuesta a soportes y operaciones en un 30%",
+      "KPI 2: Incremento de la precisión en la clasificación de correos en un 25%"
+    ]
+  },
+  "impacto_operativo_estimado": {
+    "indice_ahorro_operativo_proyectado": 80,
+    "densidad_de_automatizacion_autonoma": 70,
+    "mitigacion_de_riesgos_por_supervision_humana": 90
+  }
+}

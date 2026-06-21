@@ -1,0 +1,39 @@
+{
+  "dictamen_vsm_consolidado": "El proceso de distribución de repuestos viaja a través de los silos de Ventas, Almacén y Postventa, identificando estancamientos de inventario en la conciliación manual de cobros y en la espera de la recogida logística del partner externo, así como colas de espera en la zona de expedición y en la validación burocrática en backoffice.",
+  "metricas_vsm_globales_horas": {
+    "total_lead_time_horas": 67.5,
+    "total_valor_anadido_horas": 7.5,
+    "eficiencia_ciclo_proceso_porcentaje": 11.11
+  },
+  "desglose_etapas_flujo_valor": [
+    {
+      "etapa_silo": "Ventas",
+      "tiempo_valor_anadido_horas": 1.0,
+      "tiempo_espera_no_valor_horas": 16.0,
+      "descripcion_desperdicio": "Conciliación manual de cobros y espera en el ERP antes de emitir la orden de preparación."
+    },
+    {
+      "etapa_silo": "Almacén",
+      "tiempo_valor_anadido_horas": 1.5,
+      "tiempo_espera_no_valor_horas": 32.0,
+      "descripcion_desperdicio": "Tiempo muerto en espera de la recogida logística del partner externo en la zona de expedición."
+    },
+    {
+      "etapa_silo": "Logística de Entrega",
+      "tiempo_valor_anadido_horas": 4.0,
+      "tiempo_espera_no_valor_horas": 0.0,
+      "descripcion_desperdicio": "No se identifican desperdicios en esta etapa."
+    },
+    {
+      "etapa_silo": "Postventa",
+      "tiempo_valor_anadido_horas": 1.0,
+      "tiempo_espera_no_valor_horas": 12.0,
+      "descripcion_desperdicio": "Tiempo de validación burocrática adicional en backoffice debido a albaranes corruptos o ilegibles."
+    }
+  ],
+  "plan_de_accion_y_estrategia_lean": [
+    "Acción 1: Implementar un sistema de conciliación automática de cobros para reducir el tiempo de espera en el ERP.",
+    "Acción 2: Optimizar la logística de entrega y recogida con el partner externo para reducir el tiempo muerto en la zona de expedición.",
+    "Acción 3: Implementar un sistema de seguimiento y validación electrónica de albaranes para reducir el tiempo de validación burocrática en backoffice."
+  ]
+}

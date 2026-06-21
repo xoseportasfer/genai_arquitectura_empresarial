@@ -1,0 +1,14 @@
+{
+  "dictamen_psicosocial_del_cambio": "Análisis semántico forense de la resistencia: El tono predominante es de frustración explícita y escepticismo pasivo. La cultura interna está experimentando un dolor profundo debido a la percepción de que el nuevo sistema ERP está disminuyendo la autonomía y flexibilidad de los empleados, y aumentando la burocracia y la complejidad. El riesgo real de deserción o subadopción es alto.",
+  "matriz_perfil_friccion_porcentaje": {
+    "fatiga_cognitiva_aprendizaje": 80.0,
+    "amenaza_estatus_autonomia": 90.0,
+    "friccion_operativa_burocracia": 85.0
+  },
+  "nucleos_de_resistencia_y_conceptos_fuga": "Metáforas de vigilancia y control, palabras que denotan sobrecarga horaria y pérdida de flexibilidad, quejas sobre la complejidad del sistema y la falta de capacitación efectiva, y mención recurrente al sistema anterior como el estándar ideal.",
+  "estrategias_de_mitigación_y_desfriccion": [
+    "Capacitación personalizada y en el lugar de trabajo para reducir la fatiga cognitiva y mejorar la comprensión del sistema",
+    "Involucrar a los empleados en el proceso de diseño y implementación del sistema para aumentar la sensación de control y autonomía",
+    "Simplificar y estandarizar los procesos y procedimientos para reducir la fricción operativa y la burocracia"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "dictamen_topologia_organizacional_ona": "Análisis pericial profundo de los flujos de comunicación técnica de la empresa. Se detecta una fragmentación del conocimiento que afecta el tiempo de entrega (Time-to-Market) debido a la centralidad excesiva en individuos como 'Carlos G.' y la falta de documentación en la wiki corporativa. El aislamiento de los clústeres, especialmente en el CLÚSTER DE DATOS, genera bloqueos semanales y pérdida de visibilidad sobre cambios en la estructura de la base de datos de producción. Se diagnostican riesgos de pérdida de propiedad intelectual por la dependencia de scripts manuales y la falta de comunicación interdepartamental.",
+  "matriz_metricas_ona_porcentaje": {
+    "centralidad_intermediacion_cuellos_botella": 85.0,
+    "indice_aislamiento_silos": 92.0,
+    "eficiencia_conectividad_red": 20.0
+  },
+  "identificacion_de_puentes_y_nodos_criticos": "El nodo 'Carlos G.' actúa como cuello de botella absoluto en el CLÚSTER DE INFRAESTRUCTURA, impidiendo que los equipos de Data Engineering y QA avancen. El CLÚSTER DE DATOS se encuentra aislado, dependiendo de scripts manuales y careciendo de visibilidad sobre cambios en la estructura de la base de datos de producción.",
+  "directrices_de_reconfiguracion_topologica": [
+    "Implementar un sistema de documentación y conocimiento compartido para reducir la dependencia de individuos como 'Carlos G.'",
+    "Establecer canales de comunicación interdepartamentales para mejorar la visibilidad y coordinación entre equipos",
+    "Desarrollar un proceso de automatización de scripts y extracción de datos para reducir la dependencia de scripts manuales y mejorar la eficiencia"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "dictamen_evaluacion_procurement": "Se recomienda un conjunto de herramientas que automatice el proceso de triage de correos y la creación de tareas en Redmine. La herramienta Power Automate (anteriormente Microsoft Flow) se sugiere para automatizar la clasificación de correos y la creación de tareas en Redmine. Además, se propone la integración con Azure Cognitive Services para el análisis de texto y la determinación de la importancia del contenido del correo. Esta solución mitiga las ineficiencias del proceso al reducir el tiempo de respuesta y la carga de trabajo manual. La estrategia recomendada de licenciamiento e implantación es la suscripción a Microsoft 365 y la utilización de los servicios de Azure bajo un modelo de pago por consumo.",
+  "indicadores_agregados_portafolio_porcentaje": {
+    "eficiencia_coste": 80.0,
+    "compatibilidad_ecosistema": 90.0,
+    "retorno_tecnologico": 85.0
+  },
+  "matriz_comparativa_herramientas": [
+    {
+      "necesidad": "Automatizar el triage de correos y la creación de tareas en Redmine",
+      "herramienta_recomendada": "Power Automate",
+      "ventajas": "Integración con Outlook y Redmine, automatización de flujos de trabajo, análisis de texto con Azure Cognitive Services",
+      "inconvenientes": "Curva de aprendizaje para la configuración de flujos de trabajo, dependencia de la infraestructura de Microsoft",
+      "costes_aproximados": "5-10 euros por usuario/mes",
+      "score_coste_burbuja": 60.0,
+      "score_valor_burbuja": 90.0
+    },
+    {
+      "necesidad": "Análisis de texto y determinación de la importancia del contenido del correo",
+      "herramienta_recomendada": "Azure Cognitive Services",
+      "ventajas": "Análisis de texto avanzado, integración con Power Automate",
+      "inconvenientes": "Costes adicionales por consumo, requerimientos de infraestructura de Azure",
+      "costes_aproximados": "0,05-0,10 euros por transacción",
+      "score_coste_burbuja": 40.0,
+      "score_valor_burbuja": 85.0
+    }
+  ]
+}

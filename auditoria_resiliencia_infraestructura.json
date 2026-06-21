@@ -1,0 +1,14 @@
+{
+  "dictamen_estres_resiliencia": "La infraestructura actual presenta una cadena latente de fallas en cascada significativa. En caso de colapso del clúster principal en 'europe-west1', la recuperación depende de la disponibilidad del Director de Operaciones y su capacidad para acceder al token físico con las llaves de cifrado, lo que introduce un punto único de fallo. Además, la dependencia de un script Bash almacenado en un repositorio privado de GitLab que corre en una máquina virtual dentro de la misma infraestructura comprometida aumenta el riesgo. El impacto en los Acuerdos de Nivel de Servicio (SLAs) corporativos sería sustancial, considerando el RTO y RPO declarados. La madurez de la infraestructura frente a ciberataques, caídas de la nube o catástrofes físicas es baja debido a la falta de redundancia y la dependencia de componentes críticos en una sola región.",
+  "matriz_scoring_resiliencia_porcentaje": {
+    "redundancia_infraestructura": 20.0,
+    "viabilidad_procedimental_drp": 30.0,
+    "probabilidad_cumplimiento_rto_rpo": 40.0
+  },
+  "puntos_unicos_de_fallo_spojs_ocultos": "Un balanceador de carga no replicado, un único administrador de claves SSH inaccesible fuera de la VPN corporativa caída, buckets de backup en la misma cuenta raíz comprometida, y bases de datos compartidas sin read-replicas cross-region. Además, la dependencia del Director de Operaciones para iniciar el proceso de recuperación y el almacenamiento de las llaves de cifrado en un token físico guardado en la oficina central son puntos críticos de fallo.",
+  "contramedidas_y_arquitectura_mitigacion": [
+    "Implementar un clúster de Kubernetes (GKE) en una región diferente con configuración idéntica para redundancia y failover automático",
+    "Distribuir los backups en diferentes zonas de disponibilidad y utilizar un sistema de almacenamiento de objetos con redundancia cruzada de región",
+    "Desarrollar un plan de continuidad que no dependa de la presencia física del Director de Operaciones, como la implementación de un sistema de autenticación y autorización basado en roles y la automatización del proceso de recuperación"
+  ]
+}

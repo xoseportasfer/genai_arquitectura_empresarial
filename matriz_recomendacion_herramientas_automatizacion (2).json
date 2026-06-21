@@ -1,0 +1,37 @@
+{
+  "dictamen_evaluacion_procurement": "Se recomienda el uso de herramientas de automatización y IA para mejorar la eficiencia del departamento de Componentes Transversales. La implementación de Power Automate para la automatización de tareas y la integración con Outlook, Redmine y OTRS permitirá una mejor gestión de los correos de soporte y operaciones. La herramienta de procesamiento de lenguaje natural de LangGraph puede ayudar a identificar la importancia del contenido de los correos y clasificarlos según su prioridad. La estrategia recomendada es licenciar estas herramientas bajo un modelo de suscripción mensual o anual, lo que permitirá una mayor flexibilidad y escalabilidad.",
+  "indicadores_agregados_portafolio_porcentaje": {
+    "eficiencia_coste": 80.0,
+    "compatibilidad_ecosistema": 90.0,
+    "retorno_tecnologico": 85.0
+  },
+  "matriz_comparativa_herramientas": [
+    {
+      "necesidad": "Automatizar la clasificación y respuesta de correos de soporte y operaciones",
+      "herramienta_recomendada": "Power Automate",
+      "ventajas": "Integración con Outlook, Redmine y OTRS, automatización de tareas, flexibilidad y escalabilidad",
+      "inconvenientes": "Curva de aprendizaje moderada, dependencia de la infraestructura de Microsoft",
+      "costes_aproximados": "5-10 euros por usuario/mes",
+      "score_coste_burbuja": 60.0,
+      "score_valor_burbuja": 80.0
+    },
+    {
+      "necesidad": "Identificar la importancia del contenido de los correos y clasificarlos según su prioridad",
+      "herramienta_recomendada": "LangGraph",
+      "ventajas": "Procesamiento de lenguaje natural avanzado, integración con Power Automate, flexibilidad y escalabilidad",
+      "inconvenientes": "Coste moderado, dependencia de la infraestructura de LangGraph",
+      "costes_aproximados": "10-20 euros por usuario/mes",
+      "score_coste_burbuja": 50.0,
+      "score_valor_burbuja": 90.0
+    },
+    {
+      "necesidad": "Crear tareas en Redmine según la importancia del contenido de los correos",
+      "herramienta_recomendada": "Power Automate con integración con Redmine",
+      "ventajas": "Automatización de tareas, integración con Redmine, flexibilidad y escalabilidad",
+      "inconvenientes": "Dependencia de la infraestructura de Microsoft y Redmine",
+      "costes_aproximados": "5-10 euros por usuario/mes",
+      "score_coste_burbuja": 60.0,
+      "score_valor_burbuja": 80.0
+    }
+  ]
+}

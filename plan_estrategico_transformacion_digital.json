@@ -1,0 +1,28 @@
+{
+  "diagnostico_situacional": "La compañía de seguros enfrenta una ineficiencia significativa en su departamento legal y de reclamaciones, donde el proceso de revisión de contratos de pólizas y respuesta a disputas de asegurados tarda una media de 14 días. Esto se debe a la revisión manual de documentos PDF de 80 páginas y la necesidad de que analistas seniors intervengan en cada caso. La competencia directa procesa reclamaciones estándar en menos de 48 horas, lo que ha llevado a una pérdida del 12% de clientes en los procesos de renovación anual. Además, los costes de personal interno están aumentando debido a las horas extras requeridas para manejar la carga de trabajo.",
+  "matriz_scoring_estrategico_porcentaje": {
+    "roi_estimado": 85.0,
+    "complejidad_implementacion": 60.0,
+    "impacto_operativo": 90.0
+  },
+  "automatizaciones_y_herramientas_concretas": [
+    {
+      "solucion": "Implementación de un sistema de revisión automática de contratos de pólizas utilizando IA Generativa",
+      "herramientas": "Herramientas de procesamiento de lenguaje natural como IBM Watson o Google Cloud Natural Language, y software de gestión de documentos como Adobe Acrobat",
+      "coste_estimado": "Alto",
+      "tiempo_meses": 9
+    },
+    {
+      "solucion": "Desarrollo de una aplicación móvil para que los asegurados puedan enviar reclamaciones y documentos de forma digital",
+      "herramientas": "Plataformas de desarrollo móvil como React Native o Flutter, y servicios de almacenamiento en la nube como AWS S3",
+      "coste_estimado": "Medio",
+      "tiempo_meses": 6
+    }
+  ],
+  "roadmap_de_implantacion_secuencial": [
+    "Fase 1 (0-3 meses): Análisis de requisitos y diseño del sistema de revisión automática de contratos de pólizas",
+    "Fase 2 (3-6 meses): Desarrollo y prueba del sistema de revisión automática y la aplicación móvil",
+    "Fase 3 (6+ meses): Implementación y escalado del sistema, así como capacitación del personal y monitoreo de la adopción"
+  ],
+  "risgos_y_dependencias_criticas": "Riesgos potenciales incluyen la calidad deficiente de los datos de entrenamiento para el sistema de revisión automática, la resistencia al cambio por parte del personal interno, y la necesidad de cumplir con regulaciones de privacidad de datos. Dependencias críticas incluyen la colaboración con proveedores de tecnología y la disponibilidad de recursos financieros y humanos para el proyecto."
+}

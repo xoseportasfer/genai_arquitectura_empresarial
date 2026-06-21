@@ -1,0 +1,46 @@
+{
+  "dictamen_evaluacion_procurement": "Se prefiere el conjunto de herramientas seleccionado debido a su capacidad para mitigar las ineficiencias del proceso de reclamaciones de forma nativa y automatizada. La estrategia recomendada de licenciamiento e implantación es la adquisición de licencias de uso para las herramientas de procesamiento de PDF y orquestación de agentes lógicos, y la implementación de un conector personalizado para la integración con el sistema web ERP local. Esto permitirá una mayor eficiencia en el procesamiento de reclamaciones y una reducción de los costos asociados.",
+  "indicadores_agregados_portafolio_porcentaje": {
+    "eficiencia_coste": 80.0,
+    "compatibilidad_ecosistema": 90.0,
+    "retorno_tecnologico": 95.0
+  },
+  "matriz_comparativa_herramientas": [
+    {
+      "necesidad": "Monitorear el buzón compartido de soporte y descargar los formularios adjuntos",
+      "herramienta_recomendada": "Microsoft Power Automate",
+      "ventajas": "Integración con Outlook, facilidad de uso y configuración",
+      "inconvenientes": "Limitaciones en la cantidad de correos electrónicos que se pueden procesar al día",
+      "costes_aproximados": "15-30 USD por usuario/mes",
+      "score_coste_burbuja": 60.0,
+      "score_valor_burbuja": 80.0
+    },
+    {
+      "necesidad": "Leer los PDFs de reclamación de daños y extraer de forma estructurada los importes, DNIs y conceptos",
+      "herramienta_recomendada": "Adobe Document Cloud",
+      "ventajas": "Capacidad de extracción de texto y datos de PDF, integración con otras herramientas de Adobe",
+      "inconvenientes": "Costo adicional por la cantidad de documentos procesados",
+      "costes_aproximados": "20-50 USD por usuario/mes",
+      "score_coste_burbuja": 50.0,
+      "score_valor_burbuja": 90.0
+    },
+    {
+      "necesidad": "Desarrollar un sistema de orquestación de agentes lógicos para evaluar si la reclamación cumple con los criterios legales internos de la empresa de forma automatizada",
+      "herramienta_recomendada": "Microsoft Power Apps",
+      "ventajas": "Facilidad de creación de aplicaciones personalizadas, integración con otras herramientas de Microsoft",
+      "inconvenientes": "Requiere conocimientos de programación para la creación de aplicaciones complejas",
+      "costes_aproximados": "10-30 USD por usuario/mes",
+      "score_coste_burbuja": 70.0,
+      "score_valor_burbuja": 85.0
+    },
+    {
+      "necesidad": "Realizar la inserción de los expedientes validados dentro de un sistema web ERP local que no dispone de endpoints públicos ni APIs documentadas",
+      "herramienta_recomendada": "Conector personalizado desarrollado con Microsoft Power Apps y API de pantalla",
+      "ventajas": "Permite la integración con el sistema web ERP local sin requerir endpoints públicos ni APIs documentadas",
+      "inconvenientes": "Requiere conocimientos de programación y desarrollo de aplicaciones personalizadas",
+      "costes_aproximados": "100-500 USD por mes (dependiendo del desarrollo y mantenimiento)",
+      "score_coste_burbuja": 40.0,
+      "score_valor_burbuja": 95.0
+    }
+  ]
+}
